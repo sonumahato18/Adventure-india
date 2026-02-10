@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gateway of India | Adventure India</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#070314;
+  color:#fff;
+}
+
+/* ===== HEADER TITLE ===== */
+.page-title{
+  text-align:center;
+  padding:60px 20px 80px;
+  background: linear-gradient(120deg,#bc5f1df9,#fa9740fb);
+  color:#ffffff;
+}
+
+.page-title h1{
+  font-size:64px;
+  font-weight:700;
+}
+
+/* ===== IMAGE GRID ===== */
+.gallery{
+  padding:80px;
+  background:#fff;
+}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.gallery-grid img{
+  width:100%;
+  height:660px;
+  object-fit:cover;
+  border-radius:24px;
+}
+
+/* ===== DESCRIPTION ===== */
+.description{
+  background:#fff;
+  padding:40px 80px 100px;
+  color:#0b032d;
+}
+
+.description h2{
+  font-size:38px;
+  margin-bottom:20px;
+}
+
+.description p{
+  max-width:900px;
+  font-size:18px;
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+/* ===== HOTELS ===== */
+.hotels{
+  background:radial-gradient(circle at top, #120a2ad0, #070314d3);
+  padding:120px 80px;
+}
+
+.hotels h2{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:60px;
+}
+
+.hotel-cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+.hotel-card{
+  position:relative;
+  background:#120a2a;
+  border-radius:24px;
+  overflow:hidden;
+}
+
+.hotel-card img{
+  width:100%;
+  height:360px;
+  object-fit:cover;
+  opacity:0.85;
+}
+
+.hotel-content{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top, rgba(7, 3, 20, 0.677), rgba(7,3,20,0.2));
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:30px;
+}
+
+.hotel-content h3{
+  font-size:22px;
+}
+
+.hotel-content p{
+  font-size:14px;
+  opacity:0.8;
+  margin-top:8px;
+}
+
+/* ===== MAP ===== */
+.map-section{
+  background:#070314;
+  padding:100px 80px;
+}
+
+.map-box{
+  border-radius:30px;
+  overflow:hidden;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .gallery-grid,
+  .hotel-cards{
+    grid-template-columns:1fr;
+  }
+  .page-title h1{
+    font-size:42px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE HEADING -->
+<section class="page-title">
+  <h1>Gateway Of India</h1>
+</section>
+
+<!-- IMAGE GALLERY -->
+<section class="gallery">
+  <div class="gallery-grid">
+    <img src="images/got.jpeg">
+    <img src="images/got2.jpeg">
+    <img src="images/got4.jpeg">
+  </div>
+</section>
+
+<!-- DESCRIPTION -->
+<section class="description">
+    <center>
+  <h2>About Gateway of India</h2>
+  <p>
+    The Gateway of India is one of Mumbai’s most iconic landmarks and a symbol of the city’s
+    rich colonial history. Built between 1911 and 1924 in the Indo-Saracenic architectural style,
+    the monument was constructed to commemorate the visit of King George V and Queen Mary to India.
+  </p>
+  <p>
+    Located on the waterfront at Apollo Bunder overlooking the Arabian Sea, the Gateway of India
+    has witnessed many historic events. Today, it stands as a popular tourist destination and a
+    starting point for ferries to the Elephanta Caves, attracting visitors from around the world.
+  </p>
+  </center>
+</section>
+
+<!-- HOTELS -->
+<section class="hotels">
+  <h2>Nearest Hotels</h2>
+
+  <div class="hotel-cards">
+
+    <div class="hotel-card">
+      <img src="images/hotel diplomat.jpeg">
+      <div class="hotel-content">
+        <h3>Hotel Diplomat</h3>
+        <p>Luxury stay near Gateway of India</p>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <img src="images/carlton hotel.jpeg">
+      <div class="hotel-content">
+        <h3>Hotel Carlton</h3>
+        <p>Comfortable & premium experience</p>
+      </div>
+    </div>
+
+    <div class="hotel-card">
+      <img src="images/gardan hotel.jpeg">
+      <div class="hotel-content">
+        <h3>Hotel Garden</h3>
+        <p>Affordable and peaceful stay</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MAP (FIXED) -->
+<section class="map-section">
+  <div class="map-box">
+    <iframe
+      src="https://www.google.com/maps?q=Gateway%20of%20India%20Mumbai&output=embed"
+      width="100%"
+      height="500"
+      style="border:0;"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+<footer>
+  © 2026 Adventure India. All rights reserved.
+</footer>
+</body>
+</html>

@@ -1,0 +1,275 @@
+.name
+{
+    text-align:center;
+    text-decoration: none;
+    color:#000000;
+    font-size: 50px;
+    background-color: #4C5D8A;
+    font-family: fantasy;
+
+}
+.asd
+{border: #00008b;
+    text-align: center;
+    text-decoration: none;
+    color:#00008b;
+
+}
+.right
+{
+    width: 100%;
+    float:center;
+    position: relative;
+    padding: 10px 0px 2px 0px;
+
+    
+}
+.con {
+     width:1150px;
+     margin:0px auto;
+     display:table;
+}
+.wi {
+     width:40%;
+     float:left;
+}
+.wid {
+     width:20%;
+     float:left;
+}
+.we {
+     width:100%;
+     float:left;
+}
+.abc {
+     width: 100%;
+     float: left;
+     position: relative;
+     padding:10px 0px 2px 0px;
+     margin-top: -65px;
+     
+}
+ .logo {
+     position:centre;
+     height:135px;
+     width: auto;
+     top: 0px;
+     
+     
+}
+ .abc ul {
+     list-style:none;
+     float:left;
+}
+ .abc ul li {
+     float:left;
+     color:black;
+     margin: 20px 20px 20px 0px;
+    
+}
+.abc ul li a {
+     text-decoration: none;
+     font-weight:600;
+     font-size: 30Px;
+     color: #4C5D8A;
+
+}
+.abc ul li a:hover
+{
+    color: #00008b;
+}
+.center
+{
+    position: relative;
+    text-align: center;
+    color:#fff;
+
+}
+.cen
+{
+    position: absolute;
+    top:40%;
+    left:50%;
+    transform:translate(-50%,-50%) ;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.exp
+{
+    width: 100px;
+    border:5px dashed #fff;
+    padding: 15px;
+    margin: 10px;
+    top: 145%;
+    left: 35%;
+    position: absolute;
+    font-size: 30px;
+    color: #002050
+}
+
+.form
+{
+    width: 90px;
+    border: 5px groove  #002050;
+    position: absolute;
+    margin: 20px;
+    padding: 15px;
+    top: 102%;
+    left: 30%;
+    font-size: 25px;
+    font-family: fantasy;
+
+
+}
+.lp
+{
+    width: 8%;
+    border: 5px groove #002050;
+    position: absolute;
+    left: 55%;
+    top: 101%;
+    margin: 25px;
+    padding: 20px;
+    font-size: 20px;
+    font-family: fantasy;
+
+}
+ .card-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    margin-top: 100px;
+    background-color: #708090;
+}
+
+.card{
+    margin:  0 0 0 16px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    background-color: #e7e7e7;
+    border: none;
+    border-radius: 25px;
+    height: 400px;
+    width: 300px;
+}
+.card-img{
+    margin: 30px 0 0 0;
+width: 55%;
+height: 45%;
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+}
+.card-img:hover{
+    transform: scale(1.05);
+}
+
+.book-name{
+    font-size: 23px;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin: 14px 0 0 0 ;
+
+}
+.description{
+    margin: 14px 0 ;
+
+}
+.button{
+    background-color: #708090;
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button:hover{
+    background-color: #708090;
+}
+.horror-story
+{
+    text-transform: capitalize;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: #350e0e;
+    text-shadow: 2px 2px 6px black;
+    border-radius:10px;
+}
+.neha
+{
+    text-align: center;
+    color: #000;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 400;
+}
+.cona {
+     width:1150px;
+     margin:0px auto;
+     display:table;
+}
+.wia {
+     width:100%;
+     float:left;
+}
+.wida {
+     width:20%;
+     float:left;
+}
+.wea {
+     width:100%;
+     float:left;
+}
+.abca {
+     width: 100%;
+     float: left;
+     position: relative;
+     padding:10px 0px 2px 0px;
+     margin-top: -65px;
+     
+}
+ .abca ul {
+     list-style:none;
+     float:left;
+}
+ .abca ul li {
+     float:left;
+     color:black;
+     margin: 20px 20px 20px 0px;
+    
+}
+.abca ul li a {
+     text-decoration: none;
+     font-weight:600;
+     font-size: 30Px;
+     color: #4C5D8A;
+
+}
+.abca ul li a:hover
+{
+    color: #00008b;
+}
+.qwert
+{
+    text-align: center;
+}
+ 
+.nehaa
+{
+   text-align: center;
+    color: #0d0869;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 400;  
+}
+
+

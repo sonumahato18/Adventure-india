@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tours | Adventure India</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#070314;
+  color:#fff;
+}
+
+/* ===== HEADER ===== */
+.page-title{
+  text-align:center;
+  padding:80px 20px;
+  background:linear-gradient(120deg,#bc5f1df9,#fa9740fb);
+}
+
+.page-title h1{
+  font-size:56px;
+  font-weight:700;
+}
+
+/* ===== TOURS ===== */
+.tours{
+  padding:100px 80px;
+}
+
+.tours-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+.tour-card{
+  background:#120a2a;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,0.4);
+  transition:0.3s;
+}
+
+.tour-card:hover{
+  transform:translateY(-10px);
+}
+
+.tour-card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+/* ===== CONTENT ===== */
+.tour-content{
+  padding:25px;
+}
+
+.tour-content h3{
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.tour-content p{
+  font-size:14px;
+  opacity:0.8;
+  line-height:1.6;
+}
+
+/* ===== INFO ===== */
+.tour-info{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:20px;
+}
+
+.price{
+  font-size:20px;
+  color:#ff7a18;
+  font-weight:600;
+}
+
+.duration{
+  font-size:14px;
+  opacity:0.8;
+}
+
+/* ===== BUTTON ===== */
+.book-btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 22px;
+  background:#ff7a18;
+  color:#fff;
+  text-decoration:none;
+  border-radius:30px;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.book-btn:hover{
+  background:#ff9b4a;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:30px;
+  color:#777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .tours-grid{
+    grid-template-columns:1fr;
+  }
+  .page-title h1{
+    font-size:38px;
+  }
+  .tours{
+    padding:60px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE HEADING -->
+<section class="page-title">
+  <h1>Our Tours</h1>
+</section>
+
+<!-- TOURS SECTION -->
+<section class="tours">
+  <div class="tours-grid">
+
+    <!-- TOUR 1 -->
+    <div class="tour-card">
+      <img src="images/manali.jpg">
+      <div class="tour-content">
+        <h3>Manali Adventure Tour</h3>
+        <p>Experience snow-capped mountains, adventure sports and scenic valleys.</p>
+
+        <div class="tour-info">
+          <span class="price">₹12,999</span>
+          <span class="duration">5 Days / 4 Nights</span>
+        </div>
+
+        <a href="manali.html" class="book-btn">View Details</a>
+      </div>
+    </div>
+
+    <!-- TOUR 2 -->
+    <div class="tour-card">
+      <img src="images/varanashi.jpeg">
+      <div class="tour-content">
+        <h3>Varanasi Spiritual Tour</h3>
+        <p>Witness ancient rituals, Ganga Aarti and timeless spiritual culture.</p>
+
+        <div class="tour-info">
+          <span class="price">₹8,999</span>
+          <span class="duration">3 Days / 2 Nights</span>
+        </div>
+
+        <a href="varanasi.html" class="book-btn">View Details</a>
+      </div>
+    </div>
+
+    <!-- TOUR 3 -->
+    <div class="tour-card">
+      <img src="images/hawamahal1.jpeg">
+      <div class="tour-content">
+        <h3>Royal Rajasthan Tour</h3>
+        <p>Explore palaces, forts and royal heritage of Rajasthan.</p>
+
+        <div class="tour-info">
+          <span class="price">₹18,499</span>
+          <span class="duration">7 Days / 6 Nights</span>
+        </div>
+
+        <a href="hawa-mahal.html" class="book-btn">View Details</a>
+      </div>
+    </div>
+
+    <!-- TOUR 4 -->
+    <div class="tour-card">
+      <img src="images/kedarnath.jpeg">
+      <div class="tour-content">
+        <h3>Kedarnath Yatra</h3>
+        <p>Spiritual journey to one of the holiest shrines of Lord Shiva.</p>
+
+        <div class="tour-info">
+          <span class="price">₹14,999</span>
+          <span class="duration">6 Days / 5 Nights</span>
+        </div>
+
+        <a href="kedarnath.html" class="book-btn">View Details</a>
+      </div>
+    </div>
+
+    <!-- TOUR 5 -->
+    <div class="tour-card">
+      <img src="images/Ajmer Sharif Dargah.jpeg">
+      <div class="tour-content">
+        <h3>Ajmer Sharif Tour</h3>
+        <p>Seek blessings at the sacred Ajmer Sharif Dargah.</p>
+
+        <div class="tour-info">
+          <span class="price">₹6,499</span>
+          <span class="duration">2 Days / 1 Night</span>
+        </div>
+
+        <a href="ajmer-sharif.html" class="book-btn">View Details</a>
+      </div>
+    </div>
+
+    <!-- TOUR 6 -->
+    <div class="tour-card">
+      <img src="images/humayun tomb1.jpeg">
+      <div class="tour-content">
+        <h3>Delhi Heritage Tour</h3>
+        <p>Discover historical monuments and cultural landmarks of Delhi.</p>
+
+        <div class="tour-info">
+          <span class="price">₹7,999</span>
+          <span class="duration">3 Days / 2 Nights</span>
+        </div>
+
+        <a href="humayun-tomb.html" class="book-btn">View Details</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Adventure India. All rights reserved.
+</footer>
+
+</body>
+</html>
