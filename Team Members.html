@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Team Members | GlobalAdventure</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#070314;
+  color:#fff;
+}
+
+/* ===== HEADER ===== */
+.page-title{
+  text-align:center;
+  padding:80px 20px;
+  background:linear-gradient(120deg,#bc5f1df9,#fa9740fb);
+}
+
+.page-title h1{
+  font-size:56px;
+  font-weight:700;
+}
+
+/* ===== TEAM SECTION ===== */
+.team-section{
+  padding:100px 80px;
+}
+
+.team-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+.team-card{
+  background:#120a2a;
+  border-radius:24px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.4);
+  transition:0.3s;
+}
+
+.team-card:hover{
+  transform:translateY(-10px);
+}
+
+/* ===== RECTANGULAR IMAGE ===== */
+.team-img{
+  width:100%;
+  height:240px;
+  border-radius:16px;
+  overflow:hidden;
+  margin-bottom:20px;
+  border:3px solid #ff7a18;
+}
+
+.team-img img{
+  width:100%;
+  height:100%;
+  object-fit:contain;  
+  background:#000; 
+}
+
+.team-card:hover .team-img img{
+  transform:scale(1.05);
+}
+
+/* ===== CONTENT ===== */
+.team-card h3{
+  font-size:20px;
+  margin-bottom:8px;
+}
+
+.team-card p{
+  font-size:14px;
+  opacity:0.85;
+  margin-bottom:6px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:30px;
+  color:#777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1200px){
+  .team-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px){
+  .team-grid{grid-template-columns:1fr;}
+  .page-title h1{font-size:38px;}
+  .team-section{padding:60px 20px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE HEADING -->
+<section class="page-title">
+  <h1>Our Team Members</h1>
+</section>
+
+<!-- TEAM MEMBERS -->
+<section class="team-section">
+  <div class="team-grid">
+
+    <!-- MEMBER 1 -->
+    <div class="team-card">
+      <div class="team-img">
+        <img src="images/sariya.jpg" alt="Neha Praveen">
+      </div>
+      <h3>Neha Praveen</h3>
+      <p>Reg No: 23115060022</p>
+      <p>Branch: Computer Science Engineering</p>
+    </div>
+
+    <!-- MEMBER 2 -->
+    <div class="team-card">
+      <div class="team-img">
+        <img src="images/manju.jpg" alt="Manju Kumari">
+      </div>
+      <h3>Manju Kumari</h3>
+      <p>Reg No: 23115065005</p>
+      <p>Branch: Computer Science Engineering</p>
+    </div>
+
+    <!-- MEMBER 3 -->
+    <div class="team-card">
+      <div class="team-img">
+        <img src="images/puja.jpeg" alt="Puja Kumari">
+      </div>
+      <h3>Puja Kumari</h3>
+      <p>Reg No: 23115060024</p>
+      <p>Branch: Computer Science Engineering</p>
+    </div>
+
+    <!-- MEMBER 4 -->
+    <div class="team-card">
+      <div class="team-img">
+        <img src="images/neha.jpg" alt="Sariya Ali">
+      </div>
+      <h3>Sariya Ali</h3>
+      <p>Reg No: 23115060028</p>
+      <p>Branch: Computer Science Engineering</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Global Adventure. All rights reserved.
+</footer>
+
+</body>
+</html>
